@@ -1,0 +1,1 @@
+[Digital Learning is Obligatory: Factual Tragedy of Absurd Unpreparedness (Invoice of Pandemic Learning)](https://www.researchgate.net/publication/344718342_Digital_Learning_is_Obligatory_Factual_Tragedy_of_Absurd_Unpreparedness_Invoice_of_Pandemic_Learning)
